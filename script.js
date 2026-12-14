@@ -30,7 +30,7 @@ navLinks.querySelectorAll("a").forEach(link => {
     });
 });
 
-document.getElementById("focusSearch").addEventListener("click", () => {
+document.getElementById("focusSearch")?.addEventListener("click", () => {
     document.getElementById("home").scrollIntoView({
         behavior: "smooth"
     });
@@ -38,7 +38,7 @@ document.getElementById("focusSearch").addEventListener("click", () => {
     setTimeout(() => destinationInput.focus(), 400);
 });
 
-searchForm.addEventListener("submit", event => {
+searchForm?.addEventListener("submit", event => {
     event.preventDefault();
 
     const query = destinationInput.value.trim().toLocaleLowerCase("sq");
